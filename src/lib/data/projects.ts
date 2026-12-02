@@ -37,6 +37,38 @@ export const projects: Project[] = [
 		category: 'Applications'
 	},
 	{
+		name: 'open-taxi-data',
+		displayName: 'Open Taxi Data',
+		description:
+			'A live map, public GeoJSON API, and community feed registry for taxis available for hire.',
+		technologies: ['JavaScript', 'Node.js', 'MapLibre GL JS', 'GeoJSON'],
+		topics: ['open-data', 'taxis', 'maps', 'geojson'],
+		license: 'MIT',
+		isFeatured: true,
+		liveUrl: 'https://opentaxidata.org/',
+		projectPage: '/projects/open-taxi-data',
+		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/open-taxi-data',
+		previewImage: '/images/projects/open-taxi-data/live-map.webp',
+		previewImageAlt: 'Open Taxi Data map with yellow dots for available taxis in Singapore',
+		category: 'Web'
+	},
+	{
+		name: 'reticom',
+		displayName: 'Reticom',
+		description:
+			'Shared maps, text, and push-to-talk over Reticulum, with an Android field app and a Windows coordination workspace.',
+		technologies: ['Reticulum', 'Python', 'FastAPI', 'MapLibre GL JS'],
+		topics: ['reticulum', 'team-communication', 'offline-maps', 'push-to-talk'],
+		license: 'CC BY-NC-ND 4.0',
+		isFeatured: true,
+		projectPage: '/projects/reticom',
+		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/Reticom',
+		previewImage: '/images/projects/reticom/command-team-workspace.webp',
+		previewImageAlt:
+			'Reticom Command with team positions, an operator list, and push-to-talk controls',
+		category: 'Applications'
+	},
+	{
 		name: 'kaleido',
 		displayName: 'Kaleido',
 		description:
