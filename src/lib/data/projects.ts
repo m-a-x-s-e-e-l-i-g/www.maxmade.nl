@@ -56,12 +56,13 @@ export const projects: Project[] = [
 		name: 'reticom',
 		displayName: 'Reticom',
 		description:
-			'Shared maps, text, and push-to-talk over Reticulum, with an Android field app and a Windows coordination workspace.',
+			'Team maps and push-to-talk for Android and Windows over a Reticulum network your team hosts. Explore the harbour map in the browser demo.',
 		technologies: ['Reticulum', 'Python', 'FastAPI', 'MapLibre GL JS'],
 		topics: ['reticulum', 'team-communication', 'offline-maps', 'push-to-talk'],
 		license: 'CC BY-NC-ND 4.0',
 		isFeatured: true,
 		projectPage: '/projects/reticom',
+		liveUrl: 'https://reticom.app/',
 		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/Reticom',
 		previewImage: '/images/projects/reticom/command-team-workspace.webp',
 		previewImageAlt:

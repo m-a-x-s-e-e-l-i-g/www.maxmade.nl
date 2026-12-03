@@ -3,6 +3,7 @@
 	import ProjectHeader from '$lib/components/projects/ProjectHeader.svelte';
 
 	const repository = 'https://github.com/m-a-x-s-e-e-l-i-g/Reticom';
+	const website = 'https://reticom.app/';
 	const imageBase = '/images/projects/reticom';
 	const image = `${imageBase}/command-team-workspace.webp`;
 	const imageAlt =
@@ -31,7 +32,7 @@
 
 <Seo
 	title="Reticom - Shared Maps and Team Communication over Reticulum | MAXmade"
-	description="See Reticom Field for Android and Command for Windows in action, with shared maps, push-to-talk, verified team members, and offline routing."
+	description="Explore Reticom’s harbour map demo and see how a team keeps in touch over its own Reticulum network with Field for Android and Command for Windows."
 	{image}
 	{imageAlt}
 	largeImage
@@ -40,12 +41,13 @@
 <div class="mt-20 min-h-screen bg-gray-900 text-white">
 	<ProjectHeader
 		title="Reticom"
-		subtitle="Shared maps, text, and push-to-talk over Reticulum."
+		subtitle="Team maps and push-to-talk over a Reticulum network your team hosts."
 		tags={[
 			{ label: 'Android', color: 'green' },
 			{ label: 'Windows', color: 'blue' },
 			{ label: 'Reticulum' }
 		]}
+		visitUrl={website}
 		codeUrl={repository}
 	/>
 
@@ -126,6 +128,13 @@
 				sender details, and delivery states show when a message is still waiting or when the host
 				has acknowledged it.
 			</p>
+			<p class="mt-4 leading-relaxed text-gray-300">
+				<a href={`${website}#network`} class="underline underline-offset-4"
+					>Try the network simulation</a
+				>
+				to watch a Field phone join the team, lose cell coverage, and deliver its queued updates when
+				the connection returns.
+			</p>
 		</section>
 
 		<section aria-labelledby="layers-title" class="max-w-prose">
@@ -136,7 +145,10 @@
 				and reports when its data is stale or coverage is incomplete.
 			</p>
 			<div class="mt-4 flex flex-wrap gap-x-6 gap-y-3">
-				<a href={`${repository}#maps-and-intel-packs`} class="underline underline-offset-4">
+				<a href={`${website}#demo`} class="underline underline-offset-4">
+					Try the harbour map demo
+				</a>
+				<a href={`${repository}#map-layers`} class="underline underline-offset-4">
 					Explore maps and layers
 				</a>
 				<a href={`${repository}#run-it-locally`} class="underline underline-offset-4">
