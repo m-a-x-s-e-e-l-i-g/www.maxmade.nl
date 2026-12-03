@@ -245,15 +245,16 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'very-ssh',
-		displayName: 'Very SSH',
+		displayName: 'VerySSH',
 		description:
-			'Minimal, fast GUI application for quickly launching SSH sessions from your ~/.ssh/config.',
-		technologies: ['Python', 'GUI'],
-		topics: ['ssh', 'gui', 'ssh-config', 'productivity'],
+			'A compact SSH launcher for Windows, macOS, and Linux. Filter saved hosts and open them in your terminal.',
+		technologies: ['Tauri', 'Rust', 'React', 'TypeScript'],
+		topics: ['ssh', 'openssh', 'desktop', 'productivity'],
 		stars: 2,
 		license: 'MIT',
 		projectPage: '/projects/very-ssh',
 		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/very-ssh',
+		brandImage: '/images/projects/veryssh/icon.png',
 		category: 'Applications'
 	},
 	{
