@@ -9,9 +9,9 @@
 			icon: '🐙',
 			metrics: [
 				{ label: 'Total Contributions', value: '5,284' },
-				{ label: 'Total Stars Earned', value: '145' },
-				{ label: 'Commits (2026)', value: '1332' },
-				{ label: 'Pull Requests', value: '243' }
+				{ label: 'Total Stars Earned', value: '146' },
+				{ label: 'Commits (2026)', value: '1336' },
+				{ label: 'Pull Requests', value: '244' }
 			],
 			color: 'from-gray-600 to-gray-800',
 			link: 'https://github.com/m-a-x-s-e-e-l-i-g'
