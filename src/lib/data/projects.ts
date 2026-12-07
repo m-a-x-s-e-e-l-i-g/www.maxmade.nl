@@ -47,6 +47,7 @@ export const projects: Project[] = [
 		isFeatured: true,
 		liveUrl: 'https://opentaxidata.org/',
 		projectPage: '/projects/open-taxi-data',
+		stars: 1,
 		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/open-taxi-data',
 		previewImage: '/images/projects/open-taxi-data/live-map.webp',
 		previewImageAlt: 'Open Taxi Data map with yellow dots for available taxis in Singapore',
@@ -63,6 +64,7 @@ export const projects: Project[] = [
 		isFeatured: true,
 		projectPage: '/projects/reticom',
 		liveUrl: 'https://reticom.app/',
+		stars: 3,
 		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/Reticom',
 		previewImage: '/images/projects/reticom/command-team-workspace.webp',
 		previewImageAlt:
@@ -111,7 +113,7 @@ export const projects: Project[] = [
 		license: 'GPL-3.0',
 		isFeatured: true,
 		projectPage: '/projects/medianav-maxmade',
-		stars: 53,
+		stars: 55,
 		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/MediaNav-to-Evolution-Upgrade',
 		previewImage: '/images/projects/medianav/home-after.jpg',
 		category: 'Applications'
