@@ -10,7 +10,7 @@
 			metrics: [
 				{ label: 'Total Contributions', value: '5,284' },
 				{ label: 'Total Stars Earned', value: '147' },
-				{ label: 'Commits (2026)', value: '1348' },
+				{ label: 'Commits (2026)', value: '1349' },
 				{ label: 'Pull Requests', value: '248' }
 			],
 			color: 'from-gray-600 to-gray-800',
