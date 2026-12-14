@@ -10,8 +10,8 @@
 			metrics: [
 				{ label: 'Total Contributions', value: '5,284' },
 				{ label: 'Total Stars Earned', value: '147' },
-				{ label: 'Commits (2026)', value: '1352' },
-				{ label: 'Pull Requests', value: '248' }
+				{ label: 'Commits (2026)', value: '1354' },
+				{ label: 'Pull Requests', value: '249' }
 			],
 			color: 'from-gray-600 to-gray-800',
 			link: 'https://github.com/m-a-x-s-e-e-l-i-g'
@@ -22,7 +22,7 @@
 			metrics: [
 				// Updated 2026-02-13 via xboxgamertag.com
 				{ label: 'Gamerscore', value: '11,575' },
-				{ label: 'Games Played', value: '30' }
+				{ label: 'Games Played', value: '0' }
 			],
 			color: 'from-green-600 to-green-800',
 			link: 'https://xboxgamertag.com/search/Snurkpop'
@@ -32,7 +32,7 @@
 			icon: '📺',
 			metrics: [
 				// Updated 2025-09-29 from profile page (All Time watched)
-				{ label: 'Shows', value: '151d 8h 7m' },
+				{ label: 'Shows', value: '151d 6h 54m' },
 				{ label: 'Episodes', value: '5,842' },
 				{ label: 'Movies', value: '149d 14h 46m' },
 				{ label: 'Films', value: '1,800' }
