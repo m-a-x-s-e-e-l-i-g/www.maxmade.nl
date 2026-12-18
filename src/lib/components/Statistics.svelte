@@ -10,8 +10,8 @@
 			metrics: [
 				{ label: 'Total Contributions', value: '5,284' },
 				{ label: 'Total Stars Earned', value: '147' },
-				{ label: 'Commits (2026)', value: '1363' },
-				{ label: 'Pull Requests', value: '249' }
+				{ label: 'Commits (2026)', value: '1370' },
+				{ label: 'Pull Requests', value: '251' }
 			],
 			color: 'from-gray-600 to-gray-800',
 			link: 'https://github.com/m-a-x-s-e-e-l-i-g'
@@ -32,9 +32,9 @@
 			icon: '📺',
 			metrics: [
 				// Updated 2025-09-29 from profile page (All Time watched)
-				{ label: 'Shows', value: '151d 6h 54m' },
-				{ label: 'Episodes', value: '5,842' },
-				{ label: 'Movies', value: '149d 14h 46m' },
+				{ label: 'Shows', value: '151d 8h 46m' },
+				{ label: 'Episodes', value: '5,844' },
+				{ label: 'Movies', value: '149d 14h 47m' },
 				{ label: 'Films', value: '1,800' }
 			],
 			color: 'from-red-600 to-red-800',
