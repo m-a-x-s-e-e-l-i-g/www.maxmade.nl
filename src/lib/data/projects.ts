@@ -113,7 +113,7 @@ export const projects: Project[] = [
 		license: 'GPL-3.0',
 		isFeatured: true,
 		projectPage: '/projects/medianav-maxmade',
-		stars: 60,
+		stars: 64,
 		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/MediaNav-to-Evolution-Upgrade',
 		previewImage: '/images/projects/medianav/home-after.jpg',
 		category: 'Applications'
@@ -241,7 +241,7 @@ export const projects: Project[] = [
 			'Utilities to convert and manipulate LGU firmware files for Renault/Dacia MediaNav systems.',
 		technologies: ['Python'],
 		topics: ['converter', 'renault', 'dacia', 'lgu', 'medianav', 'firmware'],
-		stars: 8,
+		stars: 9,
 		license: 'MIT',
 		githubUrl: 'https://github.com/m-a-x-s-e-e-l-i-g/LGU-file-tools',
 		category: 'Docs & Tools'
