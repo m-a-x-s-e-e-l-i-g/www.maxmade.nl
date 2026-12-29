@@ -10,8 +10,8 @@
 			metrics: [
 				{ label: 'Total Contributions', value: '5,284' },
 				{ label: 'Total Stars Earned', value: '159' },
-				{ label: 'Commits (2026)', value: '1437' },
-				{ label: 'Pull Requests', value: '264' }
+				{ label: 'Commits (2026)', value: '1446' },
+				{ label: 'Pull Requests', value: '266' }
 			],
 			color: 'from-gray-600 to-gray-800',
 			link: 'https://github.com/m-a-x-s-e-e-l-i-g'
@@ -32,10 +32,10 @@
 			icon: '📺',
 			metrics: [
 				// Updated 2025-09-29 from profile page (All Time watched)
-				{ label: 'Shows', value: '151d 15h 43m' },
-				{ label: 'Episodes', value: '5,854' },
-				{ label: 'Movies', value: '149d 22h 2m' },
-				{ label: 'Films', value: '1,802' }
+				{ label: 'Shows', value: '151d 17h 34m' },
+				{ label: 'Episodes', value: '5,856' },
+				{ label: 'Movies', value: '150d 39m' },
+				{ label: 'Films', value: '1,803' }
 			],
 			color: 'from-red-600 to-red-800',
 			link: 'https://trakt.tv/users/garlfed'
