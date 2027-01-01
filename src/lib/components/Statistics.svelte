@@ -10,7 +10,7 @@
 			metrics: [
 				{ label: 'Total Contributions', value: '5,284' },
 				{ label: 'Total Stars Earned', value: '163' },
-				{ label: 'Commits (2026)', value: '1450' },
+				{ label: 'Commits (2027)', value: '0' },
 				{ label: 'Pull Requests', value: '266' }
 			],
 			color: 'from-gray-600 to-gray-800',
@@ -32,8 +32,8 @@
 			icon: '📺',
 			metrics: [
 				// Updated 2025-09-29 from profile page (All Time watched)
-				{ label: 'Shows', value: '151d 19h 21m' },
-				{ label: 'Episodes', value: '5,857' },
+				{ label: 'Shows', value: '151d 21h 13m' },
+				{ label: 'Episodes', value: '5,859' },
 				{ label: 'Movies', value: '150d 36m' },
 				{ label: 'Films', value: '1,803' }
 			],
